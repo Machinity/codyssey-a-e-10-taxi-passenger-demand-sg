@@ -1,0 +1,22 @@
+# 가상환경
+.venv/
+
+# 원시 운행 기록과 대용량 중간 산출물 (저장소에 올리지 않음)
+data/raw/
+data/interim/
+*.parquet
+
+# 비밀 값 (앱 토큰, 키 파일)
+.env
+*.key
+*.pem
+secrets.*
+
+# 과제 제공 원본 자료
+A-E-10 제공 파일/
+
+# macOS, 파이썬, 노트북 캐시
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
