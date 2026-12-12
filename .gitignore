@@ -5,6 +5,7 @@
 data/raw/
 data/interim/
 *.parquet
+*.txt
 
 # 비밀 값 (앱 토큰, 키 파일)
 .env
