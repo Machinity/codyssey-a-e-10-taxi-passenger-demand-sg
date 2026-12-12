@@ -1,0 +1,24 @@
+{
+  "선택 기준": "검증 기간(2026-09) RMSE 최소, 조기 종료 반복 수를 n_estimators 로 고정",
+  "만든 시각": "2026-12-12T11:44:53",
+  "설정": {
+    "승차 건수": {
+      "n_estimators": 235,
+      "max_depth": 8,
+      "learning_rate": 0.1,
+      "min_child_weight": 20,
+      "subsample": 1.0,
+      "colsample_bytree": 1.0,
+      "reg_lambda": 10.0
+    },
+    "운영지표": {
+      "n_estimators": 92,
+      "max_depth": 6,
+      "learning_rate": 0.1,
+      "min_child_weight": 20,
+      "subsample": 1.0,
+      "colsample_bytree": 1.0,
+      "reg_lambda": 1.0
+    }
+  }
+}
